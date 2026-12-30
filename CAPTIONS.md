@@ -568,3 +568,11 @@ The fire left no walls, only ash — and under the ash the asphalt had melted.
 A fish at the bottom of the Mariana Trench. Not just a beautiful scene — an answer to a question scientists had asked for decades.
 
 #صناع_المجد #ماريانا #أعماق_البحر #تريست #Ocean #DeepSea
+
+## reel-64.txt
+
+أقدم الدواير دي بيرجع لحوالي سنة ٩٥٠. الراجح إنها كانت أداة لتتبع السنة الشمسية، ويمكن كمان لتنظيم مواعيد الزراعة والاحتفالات. واحدة منها اتعاد بناؤها في التمانينات، والناس بتقف عندها لحد النهارده عشان تشوف شروق الشمس في الاعتدال. وفي كاهوكيا اتكشف حاجة مش موجودة في أي موقع تاني من حضارة المسيسيبي: لقوها أول مرة في الخمسينات، وبعدين مكانها ضاع ستين سنة.
+
+These circles were a calendar for the sun. And in Cahokia something was found that no other site has — then lost for sixty years.
+
+#صناع_المجد #كاهوكيا #أمريكا #آثار #Cahokia #Archaeology
