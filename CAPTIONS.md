@@ -665,3 +665,4 @@ Being regent was not enough for her.
 
 #صناع_المجد #حتشبسوت #مصر #الكرنك #Hatshepsut #AncientEgypt
  
+ 
