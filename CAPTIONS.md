@@ -584,3 +584,11 @@ These circles were a calendar for the sun. And in Cahokia something was found th
 Trees fell in a radial pattern, like the wings of a butterfly. And no impact crater appeared.
 
 #صناع_المجد #تونجوسكا #سيبيريا #كارثة #Tunguska #Science
+
+## reel-66.txt
+
+في الجنوب تقف مجموعة اسمها القلعة: ساحة محاطة بأهرام ضخمة تتسع لمية ألف شخص، أي سكان المدينة كلهم في وقتها. وفي وسطها معبد الأفعى المكسوة بالريش، وعلى وجهه ٢٦٠ رأس أفعى حجرية، وهو رقم يطابق عدد أيام التقويم. وهذه من أقدم صور الأفعى المكسوة بالريش في أمريكا الوسطى، الشخصية اللي عرفها الأزتك بعدين باسم كيتزالكواطل.
+
+Two hundred and sixty stone serpent heads. A number that matches the days of the calendar.
+
+#صناع_المجد #تيوتيهواكان #المكسيك #آثار #Teotihuacan #Archaeology
