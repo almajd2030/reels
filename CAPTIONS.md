@@ -664,5 +664,12 @@ The siege of Jerusalem began on the twentieth of September.
 Being regent was not enough for her.
 
 #صناع_المجد #حتشبسوت #مصر #الكرنك #Hatshepsut #AncientEgypt
- 
+
+## reel-76.txt
+
+السومريين عرفوا الأرض دي باسم مجان، وكانت مصدر للنحاس. وعُمان كانت على طرق التجارة بين الجزيرة العربية والهند وبلاد الرافدين، وفي جنوبها في ظفار بتنمو أشجار اللبان، وكان اللبان من أثمن السلع في العالم القديم، بيستخدموه في البخور والطقوس.
+
+Frankincense was one of the most precious goods of the ancient world.
+
+#صناع_المجد #عمان #اللبان #ظفار #Oman #Frankincense
  
