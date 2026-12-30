@@ -656,4 +656,12 @@ A fortress on the Bosphorus to control the waterway.
 The siege of Jerusalem began on the twentieth of September.
 
 #صناع_المجد #القدس #صلاح_الدين #حطين #Jerusalem #Saladin
+
+## reel-75.txt
+
+الوصاية مكانتش كفاية عليها. بحلول السنة السابعة من الحكم ظهرت في النقوش بالألقاب الملكية الكاملة وبقت شريكة في الحكم مع الملك الطفل، وفي تماثيلها لبست زي الملوك الرجال وحتى اللحية المستعارة عشان تخاطب دولة متعودة إن راجل هو اللي يحكمها. ووقف جانبها رجال أقوياء، أبرزهم سنموت كبير أمنائها ومهندس مشاريعها، واللي اتصور وهو شايل بنتها نفرورع.
+
+Being regent was not enough for her.
+
+#صناع_المجد #حتشبسوت #مصر #الكرنك #Hatshepsut #AncientEgypt
  
