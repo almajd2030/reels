@@ -648,4 +648,3 @@ A narrow passage between rock walls. The Siq.
 A fortress on the Bosphorus to control the waterway.
 
 #صناع_المجد #القسطنطينية #محمد_الفاتح #العثمانيين #Constantinople #Ottoman
- 
