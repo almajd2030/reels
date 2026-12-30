@@ -640,3 +640,4 @@ A narrow passage between rock walls. The Siq.
 A narrow passage between rock walls. The Siq.
 
 #صناع_المجد #البتراء #الأردن #الأنباط #Petra #Archaeology
+ 
