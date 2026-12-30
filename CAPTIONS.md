@@ -673,3 +673,4 @@ Frankincense was one of the most precious goods of the ancient world.
 
 #صناع_المجد #عمان #اللبان #ظفار #Oman #Frankincense
  
+ 
