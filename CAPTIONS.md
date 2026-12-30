@@ -536,3 +536,11 @@ No alert. No radar. The island knew a story — and that story saved most of its
 An eye for an eye — but the penalty depended on who you were. Same crime, different punishment.
 
 #صناع_المجد #حمورابي #بابل #تاريخ #Hammurabi #History
+
+## reel-60.txt
+
+في تلك الليلة انقطع التيار الكهربائي، فغرقت المدينة في الظلام، وزاد ده في الارتباك. والرماد كان لسه بيتساقط، والناس لسه بيصلّوا — لأنهم كانوا فاكرين إن المدينة الكبيرة أأمن من القرية الصغيرة. وبين ٥ و٨ مايو، كان أهم سؤال في سانت بيير سؤال واحد: نخرج ولا نبقى؟
+
+The power was cut. The city went dark while the ash was still falling — and the only question was: leave, or stay?
+
+#صناع_المجد #سانت_بيير #بركان #مارتينيك #History #Volcano
