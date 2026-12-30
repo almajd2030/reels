@@ -672,6 +672,12 @@ Being regent was not enough for her.
 Frankincense was one of the most precious goods of the ancient world.
 
 #صناع_المجد #عمان #اللبان #ظفار #Oman #Frankincense
- 
- 
+
+## reel-77.txt
+
+في أكتوبر ١٨٧٢ القبطان بنجامين بريغز تولى قيادة السفينة، وكانت شايلة ١٧٠١ برميل كحول متجهة لجنوا في إيطاليا، ومعه سبعة بحارة وزوجته وبنته الصغيرة. والسفينة غادرت نيويورك في ٧ نوفمبر، وطاقم السفينة الكندية دي جراتيا لقى آخر سطر في سجل ماري سيلست، مؤرخ في ٢٥ نوفمبر.
+
+In October 1872, Captain Benjamin Briggs took command.
+
+#صناع_المجد #ماري_سيلست #ألغاز_البحار #MaryCeleste #Mystery #History
  
