@@ -70,3 +70,5 @@
 
 ## دفعة ٢ (٥١+)
 - reel 51: Chernobyl — hook «A severe headache. A metallic taste in the mouth.» — 7 سطور إنجليزي، أول ثانية فووتاج ملوّن (عجلة بريبيات) — مرفوع ومتأكد 206.
+| 63 | `WLozSmlsolw` | ماريانا — أول سمكة على القاع (مقطع ٢) | 792.2–835.5 | 43.3 | almajd-reel-63.mp4 |
+| 64 | `KWA0tdWBtKk` | كاهوكيا — دواير الشمس (مقطع ٢) | 543.6–578.4 | 34.8 | almajd-reel-64.mp4 |
