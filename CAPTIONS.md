@@ -560,3 +560,11 @@ The ash of 536 is not from one volcano. It is at least three, erupting almost at
 The fire left no walls, only ash — and under the ash the asphalt had melted.
 
 #صناع_المجد #سان_فرانسيسكو #زلزال_١٩٠٦ #تاريخ #SanFrancisco #History
+
+## reel-63.txt
+
+السمكة دي ما كانتش مجرد مشهد جميل — كانت إجابة على سؤال علماء المحيطات سألوه لعقود: هل فيه سمك على العمق ده؟ في الوقت ده كان كثيرين فاكرين إن الحياة عند الضغط ده مستحيلة. الراجلين قعدوا على القاع عشرين دقيقة، قاسوا الحرارة ودوروا على تيار وقاسوا الإشعاع. وقبل الرحلة كانت الحسابات العلمية بتسمح باحتمال وجود حياة على العمق ده — لكن الاحتمال حاجة، وإنك تشوف كائن حي بعينك حاجة تانية.
+
+A fish at the bottom of the Mariana Trench. Not just a beautiful scene — an answer to a question scientists had asked for decades.
+
+#صناع_المجد #ماريانا #أعماق_البحر #تريست #Ocean #DeepSea
