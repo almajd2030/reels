@@ -576,3 +576,11 @@ A fish at the bottom of the Mariana Trench. Not just a beautiful scene — an an
 These circles were a calendar for the sun. And in Cahokia something was found that no other site has — then lost for sixty years.
 
 #صناع_المجد #كاهوكيا #أمريكا #آثار #Cahokia #Archaeology
+
+## reel-65.txt
+
+في ١٩٢٧ وصلت أول بعثة علمية لمركز الانفجار، ولقوا أشجار ساقطة في نمط شعاعي شبه جناحي فراشة. وفي المركز نفسه أشجار واقفة من غير أغصان، ومن غير أي فوهة تصادمية. وده اللي وصّل العلماء لفكرة الانفجار في الجو: جسم انفجر على ارتفاع ٥ لـ١٠ كيلومتر، وقطره بين ٥٠ و٦٠ متر.
+
+Trees fell in a radial pattern, like the wings of a butterfly. And no impact crater appeared.
+
+#صناع_المجد #تونجوسكا #سيبيريا #كارثة #Tunguska #Science
