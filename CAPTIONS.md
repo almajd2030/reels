@@ -600,3 +600,11 @@ Two hundred and sixty stone serpent heads. A number that matches the days of the
 A narrow passage between rock walls. The Siq.
 
 #صناع_المجد #البتراء #الأردن #الأنباط #Petra #Archaeology
+
+## reel-67.txt
+
+للوصول للبتراء، الزائر بيمشي في ممر ضيق بين جدران الصخر اسمه السيق، وفي نهايته تظهر الخزنة مرة واحدة. عرضها حوالي ٢٤ متر وارتفاعها حوالي ٣٧ متر، وبعض الباحثين بيرجحوا إنها كانت مقبرة. وفيها كمان المقابر الملكية والمسرح الروماني، والدير، وهو من أكبر وأجمل وجهاتها المنحوتة في الجبل.
+
+A narrow passage between rock walls. The Siq.
+
+#صناع_المجد #البتراء #الأردن #الأنباط #Petra #Archaeology
