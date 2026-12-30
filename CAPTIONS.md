@@ -648,3 +648,12 @@ A narrow passage between rock walls. The Siq.
 A fortress on the Bosphorus to control the waterway.
 
 #صناع_المجد #القسطنطينية #محمد_الفاتح #العثمانيين #Constantinople #Ottoman
+
+## reel-74.txt
+
+حصار القدس بدأ في ٢٠ سبتمبر. كان فيها لاجئين كتير وجنود قليلين، والدفاع قاده باليان. وفي ٢ أكتوبر سلم الصليبيون المدينة واتفقوا على فدية للي عايز يمشي: عشرة دنانير للرجل، وخمسة للمرأة، ودينارين للطفل. ودخل صلاح الدين القدس.
+
+The siege of Jerusalem began on the twentieth of September.
+
+#صناع_المجد #القدس #صلاح_الدين #حطين #Jerusalem #Saladin
+ 
